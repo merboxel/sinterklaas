@@ -71,33 +71,3 @@
 | Beveilig lijst met chatGPT proof encryptie | &check;   |
 | Beveilig met tweede laag                   | &check;   |
 | Vergeet wachtwoorden niet!                 | &check;   |
-
-
-## Reminder voor de passwords
-
-Eerste password; 
-    IT-Crowed nummer &check;
-
-Tweede password; eerste 32 cijfers van pi na de comma, schrijf deze uit in matrix [32,32] als binairy representatie. Transpose de matrix, maak er weer getallen van sommeer de getallen. &check; 
-
-herinnering in super_short_int (5 bits)
-
-|       |   |
-|-------|---|
-| 00001 | 1 |
-| 00100 | 4 |
-| 00001 | 1 |
-| 00011 | 5 |
-| 01001 | 9 |
-
-transpose matrix
-
-|       |    |
-|-------|----|
-| 00000 | 0  |
-| 00001 | 1  |
-| 01000 | 8  |
-| 00010 | 2  |
-| 10111 | -9 |
-
-total := 2
